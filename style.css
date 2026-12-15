@@ -15,5 +15,5 @@ h3{color:var(--accent);margin-top:1.8rem}
 .cards strong{display:block;font-size:1.1rem;margin-bottom:.25rem}
 .cards span{color:var(--muted)}
 .promise{font-size:1.4rem;font-style:italic;color:var(--accent);text-align:center;padding:1rem;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.links a{display:inline-block;background:var(--accent);color:#fff;padding:.7rem 1.4rem;border-radius:999px;text-decoration:none;font-family:Helvetica,Arial,sans-serif}
+.links a{display:inline-block;margin:.25rem;background:var(--accent);color:#fff;padding:.7rem 1.4rem;border-radius:999px;text-decoration:none;font-family:Helvetica,Arial,sans-serif}
 footer{text-align:center;color:var(--muted);padding:2rem 1rem;border-top:1px solid var(--line);font-size:.9rem}
